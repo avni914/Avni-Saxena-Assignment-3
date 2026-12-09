@@ -1,1 +1,135 @@
-Start here to replace this in AI
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avni Saxena | UX Portfolio</title>
+  <meta name="description" content="Portfolio of Avni Saxena, UX student. Projects, skills and contact details.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    // Theme: every colour is a CSS variable; the variables flip with the browser's light/dark preference.
+    tailwind.config = {
+      darkMode: 'media',
+      theme: {
+        extend: {
+          colors: {
+            bg: 'rgb(var(--bg) / <alpha-value>)',
+            surface: 'rgb(var(--surface) / <alpha-value>)',
+            ink: 'rgb(var(--ink) / <alpha-value>)',
+            muted: 'rgb(var(--muted) / <alpha-value>)',
+            line: 'rgb(var(--line) / <alpha-value>)',
+            accent: 'rgb(var(--accent) / <alpha-value>)',
+            'on-accent': 'rgb(var(--on-accent) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['"Instrument Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {            /* light: cool paper, navy ink, muted blue accent (contrast 4.5:1+) */
+      --bg: 243 246 250; --surface: 255 255 255; --ink: 22 32 46;
+      --muted: 66 82 104; --line: 208 217 229; --accent: 48 91 140; --on-accent: 255 255 255;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {          /* dark: deep navy, soft powder-blue accent */
+        --bg: 14 20 29; --surface: 23 32 45; --ink: 232 238 246;
+        --muted: 165 178 197; --line: 45 58 76; --accent: 143 180 222; --on-accent: 12 24 40;
+      }
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+    :focus-visible { outline: 3px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 4px; }
+  </style>
+</head>
+<body class="bg-bg text-ink font-sans antialiased leading-relaxed">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-accent focus:text-on-accent focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+  <div class="mx-auto max-w-6xl lg:grid lg:grid-cols-[16rem_1fr] lg:gap-16 px-6">
+
+    <!-- Navigation: top bar on mobile, sticky sidebar on desktop -->
+    <header class="lg:sticky lg:top-0 lg:h-screen lg:py-16 py-4 flex lg:flex-col justify-between items-center lg:items-start gap-4">
+      <div>
+        <a href="#about" class="font-display text-2xl font-extrabold tracking-tight">Avni Saxena</a>
+        <p class="hidden lg:block text-muted mt-2">UX student</p>
+        <img src="ux-event.jpg" alt="Avni smiling at a University display table in front of two User Experience Design program banners, with VR headsets, controllers and laptops on the table" width="671" height="493" class="hidden lg:block mt-6 w-full h-auto rounded-xl border border-line">
+      </div>
+      <nav aria-label="Main">
+        <ul class="flex lg:flex-col gap-x-5 gap-y-2 text-sm lg:text-base font-medium">
+          <li><a class="hover:text-accent underline-offset-4 hover:underline" href="#about">About</a></li>
+          <li><a class="hover:text-accent underline-offset-4 hover:underline" href="#why-ux">Why UX</a></li>
+          <li><a class="hover:text-accent underline-offset-4 hover:underline" href="#program">My program</a></li>
+          <li><a class="hover:text-accent underline-offset-4 hover:underline" href="#skills">Skills</a></li>
+          <li><a class="hover:text-accent underline-offset-4 hover:underline" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="hidden lg:inline-block bg-accent text-on-accent font-semibold px-4 py-2 rounded-md hover:opacity-90">Hire me</a>
+    </header>
+
+    <main id="main" class="py-10 lg:py-16 space-y-24 max-w-3xl">
+
+      <section id="about" aria-labelledby="about-h">
+        <img src="ux-event.jpg" alt="Avni smiling at a University display table in front of two User Experience Design program banners, with VR headsets, controllers and laptops on the table" width="671" height="493" class="lg:hidden mb-6 w-full h-auto rounded-xl border border-line">
+        <h1 id="about-h" class="font-display text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.05]">
+          Hi, I'm Avni. I design things that are easy to use.
+        </h1>
+        <p class="mt-6 text-lg text-muted">
+          I'm a student in UX, learning how to research people's needs, design solutions and test them. Every project so far has taught me something new about how real people use real products.
+        </p>
+        <p class="mt-4 text-lg text-muted">
+          I'm looking for a team where I can keep learning and contribute to user-focused work.
+        </p>
+      </section>
+
+      <section id="why-ux" aria-labelledby="why-h">
+        <h2 id="why-h" class="font-display text-3xl font-bold tracking-tight">Why I joined UX</h2>
+        <div class="mt-6 bg-surface border border-line rounded-xl p-6 sm:p-8 space-y-4 text-lg">
+          <p>I joined UX because I like making things easier for people. Good design is often invisible: when it works, nobody notices it.</p>
+        </div>
+      </section>
+
+      <section id="program" aria-labelledby="program-h">
+        <h2 id="program-h" class="font-display text-3xl font-bold tracking-tight">What I love most about my program</h2>
+        <div class="mt-6 bg-surface border border-line rounded-xl p-6 sm:p-8 space-y-4 text-lg">
+          <p>What I love most is how much I learn by doing. Every assignment has taught me something new, and I get to use those skills right away.</p>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h" class="font-display text-3xl font-bold tracking-tight">UX skills</h2>
+        <dl class="mt-6 divide-y divide-line border-y border-line">
+          <div class="py-4 sm:grid sm:grid-cols-[12rem_1fr] gap-4">
+            <dt class="font-semibold">Research</dt>
+            <dd class="text-muted">Understanding users and what they need.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[12rem_1fr] gap-4">
+            <dt class="font-semibold">Design</dt>
+            <dd class="text-muted">Turning ideas into wireframes and prototypes.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[12rem_1fr] gap-4">
+            <dt class="font-semibold">Build</dt>
+            <dd class="text-muted">HTML, Tailwind CSS, GitHub Pages and accessibility testing with axe.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h" class="font-display text-3xl font-bold tracking-tight">Let's talk</h2>
+        <p class="mt-2 text-muted">The best way to reach me is email.</p>
+        <ul class="mt-6 space-y-2 font-medium">
+          <li><a class="text-accent underline underline-offset-4" href="mailto:avisax914@gmail.com">avisax914@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <footer class="pt-8 border-t border-line text-sm text-muted">&copy; 2026 Avni Saxena</footer>
+    </main>
+  </div>
+</body>
+</html>
